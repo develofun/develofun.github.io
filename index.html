@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="아이와 함께하는 놀이 앱 모음. 광고 없이, 회원가입 없이, 기록은 기기 안에만.">
+  <meta name="theme-color" content="#FF8A3D">
+  <title>develofun 놀이터</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --bg: #FFF8F3; --card: #FFFFFF; --ink: #3B2414; --sub: #7A5A44;
+      --brand: #FF8A3D; --brand-dark: #C25E17; --line: #F3DCCB; --soft: #FFEBDD;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      line-height: 1.6; word-break: keep-all;
+    }
+    main { max-width: 640px; margin: 0 auto; padding: 32px 20px 48px; }
+    header h1 { font-size: 28px; margin: 0 0 4px; }
+    header p { margin: 0; color: var(--sub); }
+    h2 { font-size: 20px; margin: 36px 0 12px; }
+    a { color: var(--brand-dark); }
+
+    .app {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 20px; box-shadow: 0 2px 8px rgba(138, 75, 31, .06);
+    }
+    .app-head { display: flex; gap: 16px; align-items: center; }
+    .app-head img { width: 72px; height: 72px; border-radius: 18px; flex: none; }
+    .app-head h3 { margin: 0; font-size: 22px; }
+    .app-head p { margin: 2px 0 0; color: var(--sub); font-size: 15px; }
+    .games { margin: 16px 0 0; padding-left: 20px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
+    .tags li { background: var(--soft); color: var(--brand-dark); border-radius: 999px; padding: 2px 12px; font-size: 14px; }
+
+    .btn {
+      display: inline-block; background: var(--brand); color: #fff; text-decoration: none;
+      font-weight: 700; font-size: 18px; border-radius: 14px; padding: 12px 22px; margin-top: 16px;
+    }
+    .btn:focus-visible { outline: 3px solid var(--brand-dark); outline-offset: 2px; }
+
+    .apps { display: grid; gap: 16px; }
+    .guide {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 4px 20px 18px;
+    }
+    .guide section { display: none; }
+    .guide section.on { display: block; }
+    .guide h4 { margin: 14px 0 6px; font-size: 17px; }
+    .guide ol { margin: 0; padding-left: 22px; }
+    .guide li { margin: 6px 0; }
+    .note { background: var(--soft); border-radius: 12px; padding: 10px 14px; font-size: 15px; margin-top: 12px; }
+    .ico { display: inline-block; vertical-align: -5px; width: 22px; height: 22px; }
+    .others { margin-top: 14px; font-size: 15px; }
+    .others summary { cursor: pointer; color: var(--sub); }
+    .others section { display: block; }
+
+    footer { margin-top: 40px; color: var(--sub); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+    footer p { margin: 4px 0; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>develofun 놀이터</h1>
+    <p>아이와 함께하는 놀이 앱을 만듭니다. 광고 없이, 회원가입 없이, 기록은 기기 안에만.</p>
+  </header>
+
+  <h2>설치 안내</h2>
+  <div class="guide">
+    <section data-device="android">
+      <h4>안드로이드 휴대폰에 설치하기</h4>
+      <ol>
+        <li>크롬에서 아래 앱 카드의 주황색 버튼을 눌러 앱을 열어요.</li>
+        <li>앱 화면 위쪽에 나오는 <b>[설치]</b> 버튼을 눌러요.</li>
+        <li>버튼이 안 보이면 크롬 오른쪽 위 <b>메뉴(⋮) → 앱 설치</b> (또는 홈 화면에 추가)를 눌러요.</li>
+      </ol>
+      <p class="note">설치하면 홈 화면 아이콘으로 바로 열리고, 인터넷이 없어도 놀 수 있어요.</p>
+    </section>
+
+    <section data-device="ios">
+      <h4>아이폰·아이패드 홈 화면에 추가하기</h4>
+      <ol>
+        <li><b>사파리</b>에서 아래 앱 카드의 주황색 버튼을 눌러 앱을 열어요.</li>
+        <li>아래쪽(아이패드는 위쪽)의 공유 버튼
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#007AFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="공유 아이콘"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg>
+          을 눌러요.</li>
+        <li>목록을 내려서 <b>홈 화면에 추가</b>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#3B2414" stroke-width="1.8" stroke-linecap="round" role="img" aria-label="더하기 아이콘"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg>
+          를 누르고, 오른쪽 위 <b>추가</b>를 눌러요.</li>
+      </ol>
+      <p class="note">꼭 홈 화면에 추가해서 써 주세요. 추가하지 않고 사파리에서만 쓰면, 7일 동안 열지 않았을 때 사파리가 놀이 기록을 지울 수 있어요.</p>
+    </section>
+
+    <section data-device="desktop">
+      <h4>컴퓨터에서 하기</h4>
+      <p>아래 앱 카드의 주황색 버튼을 누르면 바로 시작해요. 크롬·엣지에서는 주소창 오른쪽의 설치 아이콘으로 앱처럼 설치할 수도 있어요.</p>
+    </section>
+
+    <details class="others">
+      <summary>다른 기기 안내 보기</summary>
+      <div data-others></div>
+    </details>
+  </div>
+
+  <h2>앱</h2>
+  <!-- 새 앱: develofun.github.io/<앱>/ 에 올리고, 아래 .apps 안에 article.app 을 하나 더 추가
+       (아이콘은 images/<앱>.png, 버튼에는 data-open 을 붙이면 기기별 글자가 자동으로 바뀜) -->
+  <div class="apps">
+    <article class="app" id="memory-playground">
+      <div class="app-head">
+        <img src="images/memory-playground.png" alt="" width="72" height="72">
+        <div>
+          <h3>기억력 놀이터</h3>
+          <p>초등 저학년 작업기억 놀이</p>
+        </div>
+      </div>
+      <ul class="games">
+        <li>숫자 거꾸로, 시장에 가면, 지시 따르기, 영어 단어</li>
+        <li>매일 오늘의 코스와 스티커북, 가족과 함께하는 놀이</li>
+        <li>부모님 메뉴에서 기록 보기, 백업과 복원</li>
+      </ul>
+      <ul class="tags">
+        <li>광고 없음</li><li>회원가입 없음</li><li>기록은 기기 안에만</li><li>설치하면 인터넷 없이도</li>
+      </ul>
+      <a class="btn" href="/memory-playground/" data-open>웹에서 바로 하기</a>
+    </article>
+  </div>
+
+  <footer>
+    <p>만든 사람: develofun · 연락처: <a href="mailto:dev.fun.55@gmail.com">dev.fun.55@gmail.com</a></p>
+    <p><a href="/memory-playground/privacy.html">개인정보 처리방침</a></p>
+  </footer>
+</main>
+
+<script>
+  // 기기를 알아내서 맞는 안내를 먼저 보여 주고, 나머지는 '다른 기기 안내'로 접어 둠
+  (function () {
+    var ua = navigator.userAgent;
+    var ios = /iPhone|iPad|iPod/.test(ua) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS
+    var device = ios ? 'ios' : /Android/.test(ua) ? 'android' : 'desktop';
+    document.documentElement.dataset.device = device;
+
+    var guide = document.querySelector('.guide');
+    var others = guide.querySelector('[data-others]');
+    guide.querySelectorAll('section[data-device]').forEach(function (s) {
+      if (s.dataset.device === device) s.classList.add('on');
+      else others.appendChild(s);
+    });
+
+    var label = { android: '앱 열고 설치하기', ios: '앱 열기' }[device];
+    if (label) document.querySelectorAll('[data-open]').forEach(function (a) { a.textContent = label; });
+  })();
+</script>
+</body>
+</html>
