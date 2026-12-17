@@ -1,0 +1,17 @@
+# develofun 놀이터
+
+> 개인 개발자 develofun이 만든 무료 웹앱(PWA) 모음입니다. 모든 앱은 광고가 없고 회원가입 없이 브라우저에서 바로 쓸 수 있으며, 휴대폰 홈 화면에 설치할 수 있습니다. 한국어 앱입니다.
+
+## 앱
+
+- [기억력 놀이터](https://develofun.github.io/memory-playground/): 초등학교 저학년 아이의 작업기억(순간·단기 기억력)을 놀이로 키우는 앱. 숫자 거꾸로 말하기, 시장에 가면(물건 순서 기억), 지시 따르기, 영어 단어 듣고 고르기, 부모와 함께하는 놀이. 난이도 자동 조절, 스티커 보상, 부모용 기록 화면. 기록은 기기 안에만 저장되고, 설치하면 인터넷 없이도 됩니다. 안드로이드 APK도 있습니다.
+- [모일날](https://develofun.github.io/woori-when/): 모임 날짜를 정하고 만날 장소를 추천받는 앱. 주최자가 초대 링크를 보내면 참여자가 가능한 날짜와 출발지·귀가 위치를 적고, 가장 많이 모일 수 있는 날짜 TOP 3와 모두에게 가까운 서울·경기 음식점·카페·공원을 추천합니다. 참여자는 앱 설치나 가입이 필요 없고, 응답은 주최자만 봅니다.
+
+## 개인정보
+
+- [기억력 놀이터 개인정보 안내](https://develofun.github.io/memory-playground/privacy.html)
+- [모일날 개인정보 안내](https://develofun.github.io/woori-when/privacy.html)
+
+## 만든 사람
+
+- develofun · dev.fun.55@gmail.com · https://github.com/develofun
